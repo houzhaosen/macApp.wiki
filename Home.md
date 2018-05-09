@@ -1,46 +1,29 @@
-![mahua](mahua-logo.jpg)
-##MaHua是什么?
-一个在线编辑markdown文档的编辑器
+# Mac常用软件汇总
 
-向Mac下优秀的markdown编辑器mou致敬
+## 一、工具类
+### 1. MacDown
 
-##MaHua有哪些功能？
+>[Mac 下两款 Markdown 编辑器 Mou/MacDown 大 PK](https://www.jianshu.com/p/6c157af09e84)
 
-* 方便的`导入导出`功能
-    *  直接把一个markdown的文本文件拖放到当前这个页面就可以了
-    *  导出为一个html格式的文件，样式一点也不会丢失
-* 编辑和预览`同步滚动`，所见即所得（右上角设置）
-* `VIM快捷键`支持，方便vim党们快速的操作 （右上角设置）
-* 强大的`自定义CSS`功能，方便定制自己的展示
-* 有数量也有质量的`主题`,编辑器和预览区域
-* 完美兼容`Github`的markdown语法
-* 预览区域`代码高亮`
-* 所有选项自动记忆
+>[Markdown 从入门到精通](https://www.jianshu.com/p/3dbef7dd9c8e)
 
-##有问题反馈
-在使用中有任何问题，欢迎反馈给我，可以用以下联系方式跟我交流
+>[Markdown 语法手册 （完整整理版）](https://blog.csdn.net/witnessai1/article/details/52551362)
 
-* 邮件(dev.hubo#gmail.com, 把#换成@)
-* QQ: 287759234
-* weibo: [@草依山](http://weibo.com/ihubo)
-* twitter: [@ihubo](http://twitter.com/ihubo)
+>[Markdown 语法说明 (简体中文版)](https://www.appinn.com/markdown/)
 
-##捐助开发者
-在兴趣的驱动下,写一个`免费`的东西，有欣喜，也还有汗水，希望你喜欢我的作品，同时也能支持一下。
-当然，有钱捧个钱场（右上角的爱心标志，支持支付宝和PayPal捐助），没钱捧个人场，谢谢各位。
+### 2. Go2Shell
+* 下载地址：[官网](http://zipzapmac.com/go2shell)
+* [Mac必备神器之Go2Shell以及使用技巧](https://www.jianshu.com/p/88c6e68645c4)
 
-##感激
-感谢以下的项目,排名不分先后
+### 3. 待续。。。
 
-* [mou](http://mouapp.com/) 
-* [ace](http://ace.ajax.org/)
-* [jquery](http://jquery.com)
+## 二、开发类
+### 1. git客户端工具
 
-##关于作者
+[官网推荐](https://git-scm.com/download/gui/mac)
 
-```javascript
-  var ihubo = {
-    nickName  : "草依山",
-    site : "http://jser.me"
-  }
-```
+#### 1.1 GitHub Desktop
+* 下载地址：[官网](https://desktop.github.com/)
+
+#### 1.2 SourceTree
+* 下载地址：[官网](https://www.sourcetreeapp.com/)
