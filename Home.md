@@ -27,3 +27,11 @@
 
 #### 1.2 SourceTree
 * 下载地址：[官网](https://www.sourcetreeapp.com/)
+
+### 2. svn客户端工具
+
+#### 2.1 SnailSVN
+**收费软件**		[AppStore下载](https://itunes.apple.com/cn/app/snailsvn-%E4%B8%93%E4%B8%9A%E7%89%88-%E4%B8%8E-finder-%E7%B4%A7%E5%AF%86%E9%9B%86%E6%88%90%E7%9A%84-svn-%E5%AE%A2%E6%88%B7%E7%AB%AF/id847259925?mt=12)
+
+#### 2.2 SmartSVN
+* 下载地址：[官网](https://www.smartsvn.com/)
