@@ -15,7 +15,17 @@
 * 下载地址：[官网](http://zipzapmac.com/go2shell)
 * [Mac必备神器之Go2Shell以及使用技巧](https://www.jianshu.com/p/88c6e68645c4)
 
-### 3. 待续。。。
+### 3. Homebrew
+Homebrew是一款Mac OS平台下的软件包管理工具，拥有安装、卸载、更新、查看、搜索等很多实用的功能。简单的一条指令，就可以实现包管理，而不用你关心各种依赖和文件路径的情况，十分方便快捷。
+
+援引官方的一句话：又提示缺少套件啦？别担心，Homebrew 随时守候。Homebrew – OS X 不可或缺的套件管理器。
+
+* 下载地址：[官网](https://brew.sh/)
+* [Homebrew简介和基本使用](https://blog.csdn.net/andanlan/article/details/51589800)
+* [常用命令](Homebrew)
+* [Homebrew安装的软件放在什么地方](https://www.cnblogs.com/EasonJim/p/7875920.html)
+
+### 4. 待续。。。
 
 ## 二、开发类
 ### 1. git客户端工具
